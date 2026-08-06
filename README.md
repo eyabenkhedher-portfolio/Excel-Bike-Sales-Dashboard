@@ -9,7 +9,7 @@ The primary objective is to provide data-driven insights into customer buying pa
 
 ## 📊 Dashboard Preview
 
-![Bike Sales Dashboard](dashboard.png)
+![Bike Sales Dashboard](https://github.com/eyabenkhedher-portfolio/Excel-Bike-Sales-Dashboard/blob/main/excel_dashboard_preview.png)
 
 ---
 
